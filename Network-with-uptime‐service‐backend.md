@@ -1,0 +1,1 @@
+In `tests/data/uptime_service_network` we provide exemplary topology that includes [uptime-service-backend](https://github.com/MinaFoundation/uptime-service-backend).
