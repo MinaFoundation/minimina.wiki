@@ -1,4 +1,4 @@
-Minimina allows to create a network with default settings called `default`. This network includes several block producers, a seed node, snark coordinator and snark workers and an archive node (including postgres database and archive-service).
+Minimina allows to create a network with default settings called `default`. This network includes several block producers, a seed node, snark coordinator and snark workers and an archive node (including postgres database and archive-service). To create the network run command:
 
 ```bash
 $ minimina network create
