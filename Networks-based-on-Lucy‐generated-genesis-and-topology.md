@@ -4,38 +4,38 @@ We've included two example networks within the `./tests/data/` directory: `small
 
 ```bash
 # create large-network's docker compose file
-minimina network create \
+$ minimina network create \
   -g ./tests/data/large_network/genesis_ledger.json \
   -t ./tests/data/large_network/topology.json \
   -n large-network
 
 # start large-network
-minimina network start -n large-network
+$ minimina network start -n large-network
 
 # stop large-network
-minimina network stop -n large-network
+$ minimina network stop -n large-network
 
 # delete large-network
-minimina network delete -n large-network
+$ minimina network delete -n large-network
 ```
 
 ### Small Network
 
 ```bash
 # create small-network's docker compose file
-minimina network create \
+$ minimina network create \
   -g ./tests/data/small_network/genesis_ledger.json \
   -t ./tests/data/small_network/topology.json \
   -n small-network
 
 # start small-network
-minimina network start -n small-network
+$ minimina network start -n small-network
 
 # stop small-network
-minimina network stop -n small-network
+$ minimina network stop -n small-network
 
 # delete small-network
-minimina network delete -n small-network
+$ minimina network delete -n small-network
 ```
 
 ### Network Management
