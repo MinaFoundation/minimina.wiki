@@ -9,13 +9,13 @@ tests/data/uptime_service_network/uptime_service_config_test/
 └── minasheets.json
 ```
 
-Once config files are filled change the name of the folder from `uptime_service_config_test` to `uptime_service_config`.
+Once config files are updated, change the name of the folder from `uptime_service_config_test` to `uptime_service_config`.
 
 ```bash
 mv tests/data/uptime_service_network/uptime_service_config_test tests/data/uptime_service_network/uptime_service_config
 ```
 
-Now you should be able to create and the network:
+Now you should be able to create and start the network:
 
 ```bash
 # Create network
