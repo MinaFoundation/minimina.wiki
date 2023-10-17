@@ -1,5 +1,3 @@
-### Networks based on Lucy-generated genesis and topology
-
 We also provide two example networks in `./tests/data/`, `small_network` and `large_network`, with all required keys and files. To create and deploy these networks
 
 ```bash
