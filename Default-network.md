@@ -1,5 +1,3 @@
-### Default network
-
 Create a network with default settings called `default`
 
 ```bash
