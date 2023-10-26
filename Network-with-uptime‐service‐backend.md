@@ -5,7 +5,6 @@ The config files are placed here:
 $ tree tests/data/uptime_service_network/uptime_service_config_test/
 tests/data/uptime_service_network/uptime_service_config_test/
 ├── app_config.json
-├── aws_creds.json
 └── minasheets.json
 ```
 
